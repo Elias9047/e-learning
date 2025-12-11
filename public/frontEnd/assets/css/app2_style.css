@@ -1,0 +1,15 @@
+#footer,
+.fc-toolbar .ui-button,
+.fileinput .thumbnail {
+  text-align: center;
+}
+
+.card-header {
+    padding: 1.5rem 1.5rem;
+    margin-bottom: 0;
+    background-color: rgba(0, 0, 0, 0.03);
+    border-bottom: 1px solid #e0e8f3;
+  }
+  .card-header + .list-group .list-group-item:first-child {
+    border-top: 0;
+  }
